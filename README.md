@@ -58,17 +58,14 @@
 
 **### 2. Create a virtual environment**
 
-**```bash**
+**```bash python -m venv venv
+venv/Scripts/activate # Windows
 
-**python -m venv venv**
+#or
 
-**venv/Scripts/activate # Windows**
+source venv/bin/activate # Linux / macOS
 
-**#or**
-
-**source venv/bin/activate # Linux / macOS**
-
-**```**
+```**
 
 
 
